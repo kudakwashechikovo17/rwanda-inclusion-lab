@@ -8,6 +8,8 @@ from pages.intervention_planner import render_intervention_planner
 from pages.methodology import render_methodology
 from pages.poverty_explorer import render_poverty_explorer
 
+import utils.transport
+import utils.session
 st.set_page_config(page_title="IMIBEREHO", page_icon=":material/insights:", layout="wide")
 
 st.markdown(
